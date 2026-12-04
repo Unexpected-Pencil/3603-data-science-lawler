@@ -10,28 +10,31 @@ Try every question on your own first — the Answer Key is at the bottom, no pee
 
 **1.** (Multiple Choice) Which of these lets you write a string that spans multiple lines without using `\n`?
 A) `'...'`  B) `"..."`  C) `'''...'''`  D) `f'...'`
-
+C
 **2.** (Code Tracing) What prints?
 ```python
 word = 'Python'
 print(word[-1])
+n
 ```
 
 **3.** (Code Tracing) What prints?
 ```python
 word = 'Python'
 print(word[::-1])
+nohtyP
 ```
 
 **4.** (True/False) Writing `'It's a test'` (an unescaped apostrophe inside single quotes) causes an error.
-
+F
 **5.** (Short Answer) Why can't you run `word[0] = 'J'` if `word` is a string?
-
+Strings are not mutable and cannot be changed without creating a new string.
 **6.** (Code Tracing) What does this print (describe the spacing)?
+
 ```python
 print('Hi\tThere')
 ```
-
+'Hi There' \t adds a tab spacing
 ---
 
 ## Section B — String Methods
@@ -40,26 +43,25 @@ print('Hi\tThere')
 ```python
 print('  Ada  '.strip())
 ```
-
+'Ada'
 **8.** (Code Tracing) What prints?
 ```python
 print('the quick brown fox'.split())
 ```
-
+['the', 'quick', 'brown', 'fox']
 **9.** (Short Answer) What's the difference between using `.find()` and using the `in` keyword to check whether a substring is present?
 
 **10.** (Multiple Choice) Which method checks whether a string contains only digit characters?
 A) `.isdigit()`  B) `.isalpha()`  C) `.find()`  D) `.strip()`
-
+A
 **11.** (Code Tracing) What prints?
 ```python
 print('hello.py'.endswith('.py'))
 ```
-
+"True"
 **12.** (Short Answer) What does `'a,b,c'.split(',')` return?
-
 ---
-
+['a', 'b', 'c']
 ## Section C — Formatted Strings
 
 **13.** (Code Tracing) What prints?
@@ -67,25 +69,25 @@ print('hello.py'.endswith('.py'))
 price = 9.5
 print(f'{price:.2f}')
 ```
-
+9.50
 **14.** (Code Tracing) What prints?
 ```python
 print(f'{1234567:,}')
 ```
-
+1,234,567
 **15.** (Short Answer) What does the `f` at the front of an f-string actually do?
 
 **16.** (Multiple Choice) Which format spec right-aligns a value in a 10-character field?
 A) `:<10`  B) `:>10`  C) `:^10`  D) `:10>`
-
+B
 **17.** (Code Tracing) What prints?
 ```python
 x = 5
 print(f'{x * 2}')
 ```
-
+'10'
 **18.** (Short Answer) Name the two older string-formatting styles that predate f-strings (still seen in older code).
-
+ .format() style  %-style (oldest)
 ---
 
 ## Section D — Going Further (Bonus)
@@ -97,3 +99,4 @@ print(f'{x * 2}')
 x = 7
 print(f'{x=}')
 ```
+'x = 7'
